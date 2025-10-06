@@ -1,0 +1,133 @@
+/* Reset y base */
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+
+  /* Cursor en forma de cruz */
+  cursor: crosshair;
+}
+
+a {
+  color: #004d80;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Saltar al índice */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: #004d80;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 5px;
+  z-index: 1000;
+}
+
+/* Cabecera y pie */
+header, footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #004d80;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+header p {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}
+
+/* Navegación */
+nav {
+  background: white;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 900px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+nav h2 {
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+nav ol {
+  padding-left: 1.2rem;
+}
+nav li {
+  margin: 0.3rem 0;
+}
+
+/* Contenido principal */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+section {
+  background: white;
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+section h2 {
+  margin-top: 0;
+  color: #004d80;
+}
+
+/* Tablas */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 1rem;
+}
+table caption {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 0.6rem;
+  text-align: left;
+}
+table th {
+  background: #004d80;
+  color: white;
+}
+table tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+/* Detalles */
+details {
+  margin: 0.6rem 0;
+  background: #f2f8fc;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+details summary {
+  font-weight: bold;
+  color: #004d80;
+}
+
+/* Footer */
+footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
